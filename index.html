@@ -5,230 +5,136 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ad3a0c">
 <meta name="description" content="Pusat Bantuan dan Pelayanan Pelanggan OtoLink.">
-<meta name="apple-mobile-web-app-title" content="OtoLink Care">
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/svg+xml" href="./otolink-icon.svg">
+<link rel="icon" href="./otolink-icon.svg" type="image/svg+xml">
 <title>OtoLink Care · Pusat Bantuan</title>
 <style>
-:root{--accent:#ad3a0c;--ink:#17243a;--muted:#536176;--line:#dfe5ed;--bg:#fff8f1;--green:#137342}*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}button,input,select,textarea{font:inherit}button,summary{cursor:pointer}:focus-visible{outline:3px solid #7245c8;outline-offset:3px}button,a{touch-action:manipulation}
-.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#8c290a,#b93d0b 60%,#c5470c);color:#fff;padding:calc(20px + env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 62px max(18px,env(safe-area-inset-left))}.hero::after{content:"";position:absolute;right:-95px;top:-155px;width:350px;height:350px;border:42px solid #fff2;border-radius:50%;pointer-events:none}.hero-inner{position:relative;z-index:1;max-width:1000px;margin:auto}.top,.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:9px;font-size:21px;font-weight:850;color:inherit;background:none;border:0;padding:0;min-height:44px;text-align:left}.brand-mark{display:grid;place-items:center;width:37px;height:37px;border:1px solid #fff8;border-radius:12px;background:#fff2;font-size:15px}.brand em{color:#ffdcbd;font-style:normal}.pill{border-radius:999px;padding:6px 10px;background:#fff2;border:1px solid #fff8;font-size:12px;font-weight:750}.hero h1{font-size:clamp(29px,6vw,48px);line-height:1.08;letter-spacing:-.04em;margin:28px 0 10px;max-width:20ch}.hero p{margin:0;color:#fff5ee}.shortcut{display:flex;align-items:end;gap:8px;flex-wrap:wrap;margin-top:12px}.shortcut .field{flex:1;min-width:160px;max-width:280px}.shortcut .btn{min-height:46px}
-.wrap{max-width:1036px;margin:-32px auto 0;padding:0 max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left));position:relative;z-index:2;display:grid;gap:14px}.panel{padding:clamp(16px,3vw,25px);background:#fff;border:1px solid #f0e2d5;border-radius:20px;box-shadow:0 10px 24px #582a0b0b;min-width:0}.panel h2{margin:0 0 4px;font-size:clamp(18px,3.8vw,22px);line-height:1.25}.hint,.note{margin:0;color:var(--muted);font-size:14px}.note{font-size:12px}.grid,.support,.formgrid{display:grid;gap:12px;margin-top:16px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.support,.formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.category,.supportbox{display:flex;align-items:flex-start;gap:9px;min-width:0;border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;color:var(--ink);text-align:left}.category{flex-direction:column}.category.active{background:#fff4ea;border-color:#f26c28;box-shadow:inset 0 0 0 1px #f26c28}.category b,.category small{display:block}.category small{color:var(--muted);font-size:13px}.ico{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border-radius:13px;background:#ffeddf;font-size:21px}.cat-arrow{display:none;margin-left:auto;color:var(--accent);font-weight:800}.field{display:grid;align-content:start;gap:5px;min-width:0}.full{grid-column:1/-1}label{font-size:14px;font-weight:720}input,select,textarea{width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid #cdd6e0;border-radius:11px;background:#fff;color:var(--ink);font-size:16px}textarea{min-height:105px;resize:vertical}input[type=file]{font-size:14px}
-.actions,.trackrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.trackrow input{flex:1 1 190px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:6px;min-height:44px;border:0;border-radius:11px;padding:9px 14px;font-size:14px;font-weight:750;text-decoration:none;text-align:center}.btn:disabled{opacity:.55;cursor:not-allowed}.primary{background:var(--accent);color:#fff}.secondary{background:#ffede0;color:#812905}.ghost{background:#f0f3f7;color:#314155}.wa{background:var(--green);color:#fff}.result,.ticket,.admin-card{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:13px}.result{border-color:#b9e5ca;background:#f0fff5}.result strong{color:#16673f}.result p,.admin-card p{margin:6px 0;font-size:14px;color:var(--muted);white-space:pre-wrap}.supportbox h3,.admin-card h3{margin:0 0 5px;font-size:16px}.contact{margin:5px 0 8px;font-size:14px;font-weight:800}.admin-login{max-width:480px;margin-top:16px}.admin-login fieldset{margin:0;padding:0;border:0;min-width:0}.admin-login .field+.field{margin-top:12px}.admin-card select{max-width:270px}.admin-card details{margin:8px 0}.message{margin:12px 0 0;color:#754018}.footer{text-align:center;color:var(--muted);font-size:12px;padding:12px 16px 25px}.mobilebar{display:none}.toast{position:fixed;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);padding:10px 15px;border-radius:12px;background:var(--ink);color:#fff;font-size:14px}
-@media(max-width:640px){.hero{padding-bottom:56px}.hero h1{margin-top:20px}.wrap{margin-top:-27px}.grid,.support,.formgrid{grid-template-columns:minmax(0,1fr);gap:9px}.category{flex-direction:row;align-items:center;min-height:64px;padding:9px 11px}.cat-arrow{display:block}.full{grid-column:auto}.form-actions,.trackrow{display:grid;grid-template-columns:minmax(0,1fr)}.mobilebar{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 24px #39201012}.mobilebar .btn{padding-inline:5px}.footer{padding-bottom:calc(82px + env(safe-area-inset-bottom))}.toast{bottom:calc(72px + env(safe-area-inset-bottom))}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--accent:#ad3a0c;--ink:#17243a;--muted:#526176;--line:#dfe5ed;--bg:#fff8f1}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}button,input,textarea,select{font:inherit}button,summary{cursor:pointer}:focus-visible{outline:3px solid #7245c8;outline-offset:3px}button:disabled{opacity:.6;cursor:default}.hero{background:linear-gradient(120deg,#8c290a,#c5470c);color:#fff;padding:calc(18px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 58px max(16px,env(safe-area-inset-left))}.hero-inner,main{max-width:1000px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{border:0;padding:0;min-height:44px;background:none;color:inherit;font-size:21px;font-weight:850}.brand b{color:#ffdcbd}.top-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pill,.home-link{border:1px solid #ffffff70;border-radius:99px;padding:7px 12px;font-size:13px;font-weight:750;color:#fff;text-decoration:none}.pill{background:#ffffff20}.home-link{background:#fff;color:#842b0a;display:inline-flex;align-items:center;min-height:40px}.home-link:hover{background:#fff0e5}.hero h1{margin:22px 0 8px;font-size:clamp(29px,6vw,48px);line-height:1.1}.hero p{margin:0;color:#fff5ee}.shortcut{display:flex;align-items:end;gap:8px;flex-wrap:wrap;margin-top:12px}.shortcut input{max-width:280px}.wrap{position:relative;margin-top:-28px;padding:0 max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left));display:grid;gap:14px}.panel{min-width:0;background:#fff;border:1px solid #f0e2d5;border-radius:20px;padding:clamp(16px,3vw,25px);box-shadow:0 8px 22px #582a0b0b;scroll-margin-top:14px}.panel h2{margin:0 0 4px;font-size:22px;line-height:1.25}.hint,.note{margin:0;color:var(--muted);font-size:14px}.note{font-size:13px}.grid,.formgrid{display:grid;gap:12px;margin:14px 0}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.category{border:1px solid var(--line);border-radius:14px;padding:13px;background:#fff;color:var(--ink);text-align:left}.category strong,.category small{display:block}.category small{color:var(--muted)}.category[aria-pressed=true]{background:#fff4ea;border-color:#f26c28}.field{display:grid;gap:5px;min-width:0}.full{grid-column:1/-1}label{font-size:14px;font-weight:700}input,textarea,select{width:100%;min-width:0;min-height:44px;border:1px solid #cdd6e0;border-radius:10px;background:#fff;color:var(--ink);padding:8px 11px;font-size:16px}textarea{min-height:105px;resize:vertical}input[type=file]{font-size:14px}.actions,.trackrow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:14px}.trackrow input{flex:1 1 190px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;border:0;border-radius:11px;text-decoration:none;background:#ffede0;color:#812905;font-weight:750;font-size:14px}.primary{background:var(--accent);color:#fff}.wa{background:#137342;color:#fff}.ghost{background:#eff2f6;color:var(--ink)}.result,.ticket,.admin-card{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:13px}.result{background:#f0fff5;border-color:#b9e5ca}.result p,.ticket p,.admin-card p{margin:5px 0;white-space:pre-wrap;color:var(--muted);font-size:14px}.admin-card h3{margin:0;font-size:17px}.admin-card select{max-width:280px}.admin-card details{margin:8px 0}.space{margin-top:12px}.login{max-width:480px}.login .field+.field{margin-top:10px}.message{margin:10px 0;color:#754018}.footer{text-align:center;color:var(--muted);padding:16px;font-size:13px}.mobilebar{display:none}.toast{position:fixed;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);max-width:calc(100% - 24px);padding:10px 15px;border-radius:12px;background:var(--ink);color:#fff;font-size:14px}
+@media(max-width:640px){.grid,.formgrid{grid-template-columns:1fr;gap:9px}.category{min-height:58px}.mobilebar{position:fixed;z-index:4;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:#fff;border-top:1px solid var(--line)}.footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}.toast{bottom:calc(72px + env(safe-area-inset-bottom))}.top-actions{margin-left:auto}.home-link{min-height:38px;padding:6px 9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="hero-inner">
-<div class="top">
-<button type="button" class="brand" id="shortcutToggle" aria-controls="shortcutBox" aria-expanded="false" aria-label="OtoLink Care — buka kolom pintasan"><span class="brand-mark" aria-hidden="true">OC</span><span>Oto<em>Link</em> Care</span></button><span class="pill">Pusat Bantuan Resmi</span>
-</div>
-<form class="shortcut" id="shortcutBox" hidden>
-<div class="field"><label for="shortcutInput">Pintasan</label><input id="shortcutInput" maxlength="24" autocomplete="off" autocapitalize="none" spellcheck="false" required></div>
-<button type="submit" class="btn secondary">Buka</button><button type="button" class="btn ghost" id="shortcutClose">Tutup</button>
-</form>
-<h1>Halo, ada yang bisa kami bantu?</h1><p>Sampaikan kendala atau pertanyaan Anda. Tim pelayanan OtoLink siap membantu.</p>
+  <div class="top">
+    <button type="button" class="brand" id="logo" aria-controls="shortcutBox" aria-expanded="false" aria-label="OtoLink Care, buka pintasan admin">Oto<b>Link</b> Care</button>
+    <div class="top-actions"><span class="pill">Pusat Bantuan Resmi</span><a class="home-link" href="https://www.otolink.id" aria-label="Kembali ke situs utama OtoLink">← Kembali ke situs utama</a></div>
+  </div>
+  <form class="shortcut" id="shortcutBox" hidden>
+    <div class="field"><label for="shortcutInput">Pintasan admin</label><input id="shortcutInput" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="24" required></div>
+    <button class="btn" type="submit">Buka</button><button class="btn ghost" id="shortcutClose" type="button">Tutup</button>
+  </form>
+  <h1>Halo, ada yang bisa kami bantu?</h1><p>Sampaikan kendala atau pertanyaan Anda. Tim OtoLink siap membantu.</p>
 </div></header>
 <main class="wrap">
-<noscript><p class="panel">Aktifkan JavaScript untuk membuat dan melacak tiket. Kontak bantuan tetap tersedia.</p></noscript>
-<section class="panel" aria-labelledby="categoryTitle">
-<h2 id="categoryTitle">Pilih jenis pelayanan</h2><p class="hint">Pilih kategori yang sesuai dengan kebutuhan Anda.</p>
-<div class="grid" id="categories" role="group" aria-label="Jenis pelayanan">
-<button type="button" class="category active" data-cat="Keluhan Rental" aria-pressed="true"><span class="ico" aria-hidden="true">🚘</span><span><b>Keluhan Rental</b><small>Masalah sewa dan kendaraan</small></span><span class="cat-arrow" aria-hidden="true">›</span></button>
-<button type="button" class="category" data-cat="Layanan Mitra" aria-pressed="false"><span class="ico" aria-hidden="true">👥</span><span><b>Layanan Mitra</b><small>Bantuan untuk mitra OtoLink</small></span><span class="cat-arrow" aria-hidden="true">›</span></button>
-<button type="button" class="category" data-cat="Bantuan Umum" aria-pressed="false"><span class="ico" aria-hidden="true">🎧</span><span><b>Bantuan Umum</b><small>Pertanyaan lainnya</small></span><span class="cat-arrow" aria-hidden="true">›</span></button>
-</div></section>
-<section class="panel" id="formPanel">
-<h2>Kirim pesan kepada OtoLink</h2><p class="hint">Kategori aktif: <strong id="activeCategory">Keluhan Rental</strong></p>
-<form id="complaintForm" method="post"><div class="formgrid">
-<div class="field"><label for="name">Nama lengkap *</label><input id="name" required maxlength="90" autocomplete="name" placeholder="Nama Anda"></div>
-<div class="field"><label for="phone">Nomor WhatsApp *</label><input id="phone" type="tel" required maxlength="20" autocomplete="tel" placeholder="Contoh: 08xxxxxxxxxx"></div>
-<div class="field"><label for="email">Email (opsional)</label><input id="email" type="email" maxlength="254" autocomplete="email" placeholder="nama@email.com"></div>
-<div class="field"><label for="transaction">Nomor transaksi (opsional)</label><input id="transaction" maxlength="60" placeholder="Masukkan nomor jika ada"></div>
-<div class="field full"><label for="subject">Judul laporan *</label><input id="subject" required maxlength="120" placeholder="Ringkas kendala atau pertanyaan Anda"></div>
-<div class="field full"><label for="message">Ceritakan kebutuhan Anda *</label><textarea id="message" required maxlength="2000" placeholder="Jelaskan kronologi atau bantuan yang Anda perlukan…"></textarea></div>
-<div class="field full"><label for="attachment">Lampiran foto atau bukti (opsional)</label><input id="attachment" type="file" accept="image/*,.pdf" aria-describedby="fileHint"><span class="note" id="fileHint">Maksimal 5 MB. Berkas tidak diunggah otomatis; kirim lewat WhatsApp atau email jika diperlukan.</span></div>
-</div><div class="actions form-actions"><button class="btn primary" id="submitBtn" type="submit" disabled>Buat tiket →</button><button class="btn ghost" type="reset">Kosongkan formulir</button></div>
-<div class="result" id="submitResult" role="status" hidden></div><p class="note" style="margin-top:10px">Pembuatan tiket baru membutuhkan internet. Simpan nomor tiket untuk melacak status; bagikan hanya kepada petugas.</p>
-</form></section>
-<section class="panel">
-<h2>Lacak pengaduan</h2><p class="hint">Masukkan nomor tiket. Pelacakan hanya menampilkan status, bukan data pribadi.</p>
-<form id="trackForm" class="trackrow" method="post"><input id="trackInput" aria-label="Nomor tiket" placeholder="Masukkan nomor tiket" maxlength="40" autocomplete="off" required><button class="btn secondary" id="trackBtn" type="submit" disabled>Lacak tiket</button></form><div class="ticket" id="trackResult" aria-live="polite" hidden></div>
-</section>
-<section class="panel" id="supportPanel">
-<h2>Butuh bantuan langsung?</h2><p class="hint">Pilih saluran komunikasi yang tersedia.</p><div class="support">
-<div class="supportbox"><span class="ico" aria-hidden="true">💬</span><div><h3>WhatsApp OtoLink</h3><div class="contact">0878-1155-9627</div><a class="btn wa" href="https://wa.me/6287811559627" target="_blank" rel="noopener">Chat WhatsApp</a></div></div>
-<div class="supportbox"><span class="ico" aria-hidden="true">✉️</span><div><h3>Email Pelayanan</h3><div class="contact">otolinkcare@gmail.com</div><a class="btn secondary" href="mailto:otolinkcare@gmail.com">Kirim Email</a></div></div>
-</div></section>
-<section class="panel" id="adminPanel" aria-labelledby="adminTitle" hidden>
-<div class="head"><div><h2 id="adminTitle" tabindex="-1">Menu Admin</h2><p class="hint">Area pengelolaan tiket OtoLink.</p></div><button class="btn ghost" id="adminClose" type="button">Tutup</button></div>
-<p class="message" id="adminNotice" role="status"></p>
-<form class="admin-login" id="adminLoginForm" method="post" aria-describedby="adminNotice" hidden>
-<fieldset id="adminLoginFields" disabled>
-<div class="field"><label for="adminId">ID admin</label><input id="adminId" value="adminotolink" autocomplete="username" maxlength="40" required></div>
-<div class="field"><label for="adminPassword">Kata sandi</label><input id="adminPassword" type="password" autocomplete="current-password" maxlength="256" required></div>
-<div class="actions"><button class="btn primary" id="adminLoginBtn" type="submit">Masuk sebagai admin</button></div>
-</fieldset></form>
-<button class="btn secondary" id="adminRetry" type="button" style="margin-top:12px" hidden>Periksa koneksi lagi</button>
-<div id="adminDashboard" hidden><div class="actions"><button class="btn ghost" id="adminRefresh" type="button">Muat ulang</button><button class="btn secondary" id="adminLogout" type="button">Keluar</button></div>
-<div class="field" style="margin-top:12px"><label for="adminSearch">Saring tiket yang sudah dimuat</label><input id="adminSearch" type="search" placeholder="Nomor tiket, nama, judul, atau status"></div><div id="adminTicketRows"></div><button class="btn ghost" type="button" id="adminMore" style="margin-top:12px" hidden>Muat tiket berikutnya</button></div>
-</section></main>
+  <noscript><p class="panel">Aktifkan JavaScript untuk membuat dan melacak tiket.</p></noscript>
+  <section class="panel" aria-labelledby="categoryTitle"><h2 id="categoryTitle">Pilih jenis pelayanan</h2><p class="hint">Pilih kategori yang sesuai dengan kebutuhan Anda.</p>
+    <div class="grid" role="group" aria-label="Jenis pelayanan">
+      <button class="category" type="button" data-category="Keluhan Rental" aria-pressed="true"><strong>🚘 Keluhan Rental</strong><small>Masalah sewa dan kendaraan</small></button>
+      <button class="category" type="button" data-category="Layanan Mitra" aria-pressed="false"><strong>👥 Layanan Mitra</strong><small>Bantuan untuk mitra OtoLink</small></button>
+      <button class="category" type="button" data-category="Bantuan Umum" aria-pressed="false"><strong>🎧 Bantuan Umum</strong><small>Pertanyaan lainnya</small></button>
+    </div>
+  </section>
+  <section class="panel" id="formPanel"><h2>Kirim pesan kepada OtoLink</h2><p class="hint">Kategori aktif: <strong id="activeCategory">Keluhan Rental</strong></p>
+    <form id="complaintForm"><div class="formgrid">
+      <div class="field"><label for="name">Nama lengkap *</label><input id="name" autocomplete="name" maxlength="90" required></div>
+      <div class="field"><label for="phone">Nomor WhatsApp *</label><input id="phone" type="tel" autocomplete="tel" maxlength="20" required></div>
+      <div class="field"><label for="email">Email (opsional)</label><input id="email" type="email" autocomplete="email" maxlength="254"></div>
+      <div class="field"><label for="transaction">Nomor transaksi (opsional)</label><input id="transaction" maxlength="60"></div>
+      <div class="field full"><label for="subject">Judul laporan *</label><input id="subject" maxlength="120" required></div>
+      <div class="field full"><label for="message">Ceritakan kebutuhan Anda *</label><textarea id="message" maxlength="2000" required></textarea></div>
+      <div class="field full"><label for="attachment">Lampiran (opsional)</label><input id="attachment" type="file" accept="image/*,.pdf"><span class="note">Maksimal 5 MB. Berkas tidak diunggah otomatis, kirim secara terpisah jika diperlukan.</span></div>
+    </div><div class="actions"><button class="btn primary" id="submitBtn" type="submit" disabled>Buat tiket</button><button class="btn ghost" type="reset">Kosongkan formulir</button></div><div id="submitResult" class="result" role="status" hidden></div></form>
+  </section>
+  <section class="panel"><h2>Lacak pengaduan</h2><p class="hint">Pelacakan hanya menampilkan nomor dan status tiket.</p><form class="trackrow" id="trackForm"><input id="trackInput" aria-label="Nomor tiket" placeholder="Masukkan nomor tiket" autocomplete="off" maxlength="40" required><button class="btn" id="trackBtn" type="submit" disabled>Lacak tiket</button></form><div class="ticket" id="trackResult" role="status" hidden></div></section>
+  <section class="panel"><h2>Butuh bantuan langsung?</h2><div class="actions space"><a class="btn wa" href="https://wa.me/6287811559627" target="_blank" rel="noopener">WhatsApp · 0878-1155-9627</a><a class="btn" href="mailto:otolinkcare@gmail.com">Email · otolinkcare@gmail.com</a></div></section>
+  <section class="panel" id="adminPanel" aria-labelledby="adminTitle" hidden>
+    <div class="top"><div><h2 id="adminTitle" tabindex="-1">Menu Admin</h2><p class="hint">Area pengelolaan tiket OtoLink.</p></div><button class="btn ghost" type="button" id="adminClose">Tutup</button></div>
+    <p class="message" id="adminNotice" role="status"></p>
+    <form id="adminLoginForm" class="login space"><div class="field"><label for="adminId">ID admin</label><input id="adminId" value="adminotolink" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required></div><div class="field"><label for="adminPassword">Kata sandi</label><input id="adminPassword" type="password" autocomplete="current-password" maxlength="256" required></div><div class="actions"><button class="btn primary" id="adminLoginBtn" type="submit">Masuk sebagai admin</button></div></form>
+    <button class="btn ghost space" type="button" id="adminRetry" hidden>Periksa sesi lagi</button>
+    <div id="adminDashboard" hidden><div class="actions space"><button class="btn ghost" type="button" id="adminRefresh">Muat ulang tiket</button><button class="btn" type="button" id="adminLogout">Keluar</button></div><div class="field space"><label for="adminSearch">Saring tiket yang sudah dimuat</label><input id="adminSearch" type="search" placeholder="Nomor, nama, judul, atau status"></div><div id="adminTicketRows"></div><button class="btn ghost space" type="button" id="adminMore" hidden>Muat tiket berikutnya</button></div>
+  </section>
+</main>
 <footer class="footer">© 2026 OtoLink Care · Pusat Bantuan dan Pelayanan Pelanggan<br>otolink.id</footer>
-<nav class="mobilebar" aria-label="Akses cepat"><a class="btn primary" href="#formPanel">✎ Tulis pengaduan</a><a class="btn wa" href="https://wa.me/6287811559627" target="_blank" rel="noopener">Chat WhatsApp</a></nav>
+<nav class="mobilebar" aria-label="Akses cepat"><a class="btn primary" href="#formPanel">Tulis pengaduan</a><a class="btn wa" href="https://wa.me/6287811559627" target="_blank" rel="noopener">WhatsApp</a></nav>
 <div class="toast" id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const $=id=>document.getElementById(id);
-const statuses=['Diterima','Diproses','Menunggu Konfirmasi','Selesai'];
-const newTicket=/^OTC-[A-F0-9]{24}$/;
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const statuses = ['Diterima','Diproses','Menunggu Konfirmasi','Selesai'];
+const ticketPattern = /^OTC-[A-F0-9]{24}$/;
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const problem = (message,status=0) => Object.assign(new Error(message),{status});
 let category='Keluhan Rental',toastTimer;
-function toast(text){const t=$('toast');clearTimeout(toastTimer);t.textContent=text;t.hidden=false;toastTimer=setTimeout(()=>{t.hidden=true},3500)}
-function apiError(message,status,unavailable=false){return Object.assign(new Error(message),{status,unavailable})}
+function toast(text){const t=$('toast');clearTimeout(toastTimer);t.textContent=text;t.hidden=false;toastTimer=setTimeout(()=>t.hidden=true,3200)}
 async function api(path,body){
-  if(!/^https?:$/.test(location.protocol))throw apiError('Buka situs OtoLink Care yang sudah diterbitkan. Layanan Firebase tidak tersedia dari file HTML lokal.',0,true);
-  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
-  const headers={Accept:'application/json'},options={credentials:'same-origin',cache:'no-store',headers,signal:controller.signal,redirect:'error'};
-  if(body!==undefined){options.method='POST';headers['Content-Type']='application/json';options.body=JSON.stringify(body)}
-  try{
-    const res=await fetch('/api/care/'+path,options);
-    if(!/^application\/json\b/i.test(res.headers.get('content-type')||''))throw apiError('Layanan Firebase belum merespons. Buka situs yang sudah di-deploy dan periksa konfigurasi Hosting dan Cloud Functions.',res.status,true);
-    const data=await res.json();
-    if(!res.ok)throw apiError(typeof data?.error==='string'?data.error:'Permintaan belum berhasil.',res.status,res.status>=500);
-    return data;
-  }catch(err){
-    if(typeof err.status==='number')throw err;
-    throw apiError(err.name==='AbortError'?'Koneksi ke layanan Firebase terlalu lama. Coba lagi.':'Layanan tidak dapat dihubungi. Periksa koneksi internet dan konfigurasi Hosting.',0,true);
-  }finally{clearTimeout(timer)}
+  if(location.protocol!=='https:' && !(location.protocol==='http:'&&['localhost','127.0.0.1'].includes(location.hostname)))throw problem('Buka situs OtoLink Care melalui HTTPS. File lokal hanya menampilkan antarmuka.');
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000),options={credentials:'same-origin',cache:'no-store',redirect:'error',signal:controller.signal,headers:{Accept:'application/json'}};
+  if(body!==undefined){options.method='POST';options.headers['Content-Type']='application/json';options.body=JSON.stringify(body)}
+  try{const response=await fetch('/api/care/'+path,options),type=response.headers.get('Content-Type')||'';
+    if(response.status===404&&!/json/i.test(type))throw problem('Layanan Firebase tidak ditemukan. Periksa Cloud Functions dan rewrite Firebase Hosting.',404);
+    if(!/\bapplication\/json\b/i.test(type))throw problem('Hosting tidak mengembalikan respons Firebase. Periksa konfigurasi rewrite.',response.status);
+    let data;try{data=await response.json()}catch{throw problem('Respons Firebase tidak dapat dibaca.',502)}
+    if(!response.ok)throw problem(typeof data?.error==='string'?data.error:'Layanan menolak permintaan.',response.status);
+    if(!data||typeof data!=='object'||Array.isArray(data))throw problem('Respons Firebase tidak valid.',502);return data;
+  }catch(err){if(typeof err.status==='number')throw err;throw problem(err.name==='AbortError'?'Firebase tidak merespons dalam 12 detik. Coba lagi.':'Layanan Firebase tidak dapat dihubungi. Periksa koneksi internet.')}finally{clearTimeout(timer)}
 }
-const categories=document.querySelectorAll('#categories .category');
-categories.forEach(b=>b.addEventListener('click',()=>{for(const other of categories){other.classList.toggle('active',other===b);other.setAttribute('aria-pressed',String(other===b))}category=b.dataset.cat;$('activeCategory').textContent=category;$('formPanel').scrollIntoView({block:'start'})}));
-$('complaintForm').addEventListener('submit',async e=>{
-  e.preventDefault();const btn=$('submitBtn'),r=$('submitResult');if(btn.disabled)return;
-  const f=Object.fromEntries(['name','phone','email','transaction','subject','message'].map(id=>[id,$(id).value.trim()]));
-  const missing=['name','phone','subject','message'].find(id=>!f[id]);if(missing){toast('Mohon lengkapi kolom bertanda *.');$(missing).focus();return}
-  const file=$('attachment').files[0];if(file&&file.size>5*1024*1024){toast('Ukuran lampiran melebihi 5 MB.');return}
-  btn.disabled=true;btn.textContent='Menyimpan…';r.hidden=true;r.replaceChildren();
-  try{
-    const {id}=await api('tickets',{...f,category,attachment:file?file.name:''});
-    if(!newTicket.test(id))throw new Error('Layanan tidak mengembalikan nomor tiket yang valid. Hubungi OtoLink.');
-    const text='Halo OtoLink Care, saya ingin menindaklanjuti tiket '+id+'.'+(file?' Saya akan mengirim lampiran secara terpisah.':'');
-    const wa='https://wa.me/6287811559627?text='+encodeURIComponent(text),mail='mailto:otolinkcare@gmail.com?subject='+encodeURIComponent('Tiket '+id)+'&body='+encodeURIComponent(text);
-    r.innerHTML=`<strong>Tiket berhasil disimpan.</strong><p>Nomor tiket: <b>${esc(id)}</b>. Simpan nomor ini untuk pelacakan.</p><div class="actions"><button class="btn ghost" id="copyTicket" type="button">Salin nomor tiket</button><a class="btn wa" href="${esc(wa)}" target="_blank" rel="noopener">Kirim via WhatsApp</a><a class="btn secondary" href="${esc(mail)}">Kirim via Email</a></div>`;
-    $('copyTicket').onclick=async()=>{try{await navigator.clipboard.writeText(id);toast('Nomor tiket disalin.')}catch{toast('Salin nomor tiket langsung dari teks.')}};
-    $('trackInput').value=id;r.hidden=false;r.scrollIntoView({block:'nearest'});
-  }catch(err){toast(err.message)}finally{btn.disabled=false;btn.textContent='Buat tiket →'}
-});
-$('complaintForm').addEventListener('reset',()=>{$('submitResult').hidden=true;$('submitResult').replaceChildren()});
-$('trackForm').addEventListener('submit',async e=>{
-  e.preventDefault();const id=$('trackInput').value.trim().toUpperCase(),box=$('trackResult'),btn=$('trackBtn');if(btn.disabled)return;
-  btn.disabled=true;box.hidden=false;box.textContent='Memeriksa status…';
-  try{
-    if(/^OTC-\d{8}-[A-Z0-9]{4}$/.test(id)){
-      let t;try{const items=JSON.parse(localStorage.getItem('otolink_care_tickets_v1')||'[]');if(Array.isArray(items))t=items.find(x=>x?.id===id)}catch{}
-      box.textContent=t?'Tiket lama · Status lokal: '+t.status+'. Hubungi OtoLink untuk status terbaru.':'Tiket lama tidak ditemukan di browser ini.';return;
-    }
-    if(!newTicket.test(id)){box.textContent='Masukkan nomor tiket yang valid.';return}
-    const data=await api('track',{id});if(data?.id!==id||!statuses.includes(data.status))throw new Error('Status tiket tidak dapat dikonfirmasi.');box.textContent=id+' · Status: '+data.status;
-  }catch(err){box.textContent=err.message}finally{btn.disabled=false}
-});
-$('submitBtn').disabled=$('trackBtn').disabled=false;
-
-// Pintasan hanya membuka antarmuka. Semua izin tiket tetap diperiksa di server.
-const trigger='otolink',panel=$('adminPanel'),shortcut=$('shortcutInput'),retry=$('adminRetry'),loginForm=$('adminLoginForm'),loginFields=$('adminLoginFields'),dashboard=$('adminDashboard');
-let typed='',previousFocus=null,epoch=0,rows=[],cursor=null,loading=false,authBusy=false,retryAction=null;
-function toggleShortcut(open){$('shortcutBox').hidden=!open;$('shortcutToggle').setAttribute('aria-expanded',String(open));shortcut.value='';shortcut.setCustomValidity('');typed='';if(open)shortcut.focus()}
-$('shortcutToggle').onclick=()=>toggleShortcut($('shortcutBox').hidden);
-$('shortcutClose').onclick=()=>{toggleShortcut(false);$('shortcutToggle').focus()};
-function handleShortcut(){shortcut.setCustomValidity('');if(shortcut.value.trim().toLowerCase()===trigger)openAdmin(true)}
-shortcut.addEventListener('input',e=>{if(!e.isComposing)handleShortcut()});
-shortcut.addEventListener('compositionend',handleShortcut);
-$('shortcutBox').addEventListener('submit',e=>{e.preventDefault();if(shortcut.value.trim().toLowerCase()===trigger)openAdmin(true);else{shortcut.setCustomValidity('Pintasan tidak dikenali.');shortcut.reportValidity()}});
-document.addEventListener('keydown',e=>{
-  if(!panel.hidden||e.defaultPrevented||e.isComposing||e.repeat)return;
-  const el=e.target;if(el.matches?.('input,textarea,select')||el.isContentEditable)return;
-  if(e.ctrlKey||e.altKey||e.metaKey||!/^\p{L}$/u.test(e.key)){if(e.key!=='Shift')typed='';return}
-  typed=(typed+e.key.toLowerCase()).slice(-trigger.length);
-  if(typed===trigger){typed='';openAdmin(true)}
-});
-const publicFields='#complaintForm textarea,#complaintForm input:not([type=file]),#trackInput';
-function publicShortcut(e){
-  const el=e.target;if(!panel.hidden||e.isComposing||!el.matches?.(publicFields))return;
-  if(e.type==='input'&&e.inputType?.startsWith('delete'))return;
-  const end=el.selectionEnd??el.value.length;
-  if(el.value.slice(Math.max(0,end-trigger.length),end).toLowerCase()===trigger)openAdmin(false);
-}
-document.addEventListener('input',publicShortcut);
-document.addEventListener('compositionend',publicShortcut);
-window.addEventListener('blur',()=>{typed=''});
-const notice=text=>{$('adminNotice').textContent=text};
-function setRetry(action,label='Periksa koneksi lagi'){retryAction=action;retry.textContent=label;retry.hidden=!action}
-retry.onclick=()=>retryAction?.();
-function clearDashboard(){rows=[];cursor=null;loading=false;$('adminSearch').value='';$('adminTicketRows').replaceChildren();$('adminMore').hidden=true;$('adminMore').disabled=false;$('adminRefresh').disabled=false;dashboard.hidden=true}
-function showLogin(text,enabled){clearDashboard();loginForm.hidden=false;loginFields.disabled=!enabled;$('adminPassword').value='';notice(text)}
-function showDashboard(){setRetry(null);loginFields.disabled=true;loginForm.hidden=true;dashboard.hidden=false;loadTickets(true)}
-function openAdmin(moveFocus){
-  if(!panel.hidden){if(moveFocus){panel.scrollIntoView({block:'start'});$('adminTitle').focus({preventScroll:true})}return}
-  const fromShortcut=$('shortcutBox').contains(document.activeElement);previousFocus=fromShortcut?$('shortcutToggle'):document.activeElement;
-  if(!$('shortcutBox').hidden)toggleShortcut(false);
-  panel.hidden=false;
-  if(moveFocus){panel.scrollIntoView({block:'start'});$('adminTitle').focus({preventScroll:true})}else toast('Menu Admin terbuka di bagian bawah halaman.');
-  checkAdminSession();
-}
-async function checkAdminSession(){
-  const current=++epoch;setRetry(null);showLogin('Memeriksa koneksi dan sesi admin…',false);
-  try{
-    const data=await api('admin/session');if(current!==epoch)return;
-    if(data?.admin===true)showDashboard();
-    else if(data?.admin===false)showLogin('Masuk dengan akun admin OtoLink.',true);
-    else throw new Error('Layanan tidak mengembalikan status sesi admin yang valid. Periksa konfigurasi Cloud Functions.');
-  }catch(err){if(current===epoch){showLogin(err.status===404?'Layanan admin belum ditemukan. Periksa apakah Cloud Function careApi dan rewrite Firebase Hosting sudah di-deploy.':err.message,false);setRetry(checkAdminSession)}}
-}
-$('adminClose').onclick=()=>{
-  if(authBusy)return;
-  ++epoch;clearDashboard();setRetry(null);loginForm.hidden=true;loginFields.disabled=true;$('adminPassword').value='';notice('');typed='';panel.hidden=true;
-  (previousFocus?.isConnected&&previousFocus!==document.body?previousFocus:$('shortcutToggle')).focus();previousFocus=null;
+const categoryButtons=[...document.querySelectorAll('[data-category]')];
+categoryButtons.forEach(button=>button.onclick=()=>{category=button.dataset.category;$('activeCategory').textContent=category;categoryButtons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));$('formPanel').scrollIntoView({block:'start'})});
+$('complaintForm').onsubmit=async event=>{event.preventDefault();const button=$('submitBtn'),out=$('submitResult');if(button.disabled)return;
+  const fields=Object.fromEntries(['name','phone','email','transaction','subject','message'].map(id=>[id,$(id).value.trim()])),file=$('attachment').files[0];
+  if(!fields.name||!fields.phone||!fields.subject||!fields.message){toast('Mohon lengkapi kolom bertanda *.');return}if(file&&file.size>5*1024*1024){toast('Ukuran lampiran melebihi 5 MB.');return}
+  button.disabled=true;out.hidden=false;out.textContent='Menyimpan tiket…';
+  try{const {id}=await api('tickets',{...fields,category,attachment:file?.name||''});if(typeof id!=='string'||!ticketPattern.test(id))throw problem('Nomor tiket tidak dapat dikonfirmasi.');
+    const message=encodeURIComponent('Halo OtoLink Care, saya ingin menindaklanjuti tiket '+id+'.');
+    out.innerHTML=`<p><strong>Tiket tersimpan: ${esc(id)}</strong></p><p>Simpan nomor ini untuk pelacakan.</p><div class="actions"><button class="btn ghost" id="copyTicket" type="button">Salin nomor</button><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/6287811559627?text=${message}">WhatsApp</a><a class="btn" href="mailto:otolinkcare@gmail.com?subject=${encodeURIComponent('Tiket '+id)}&amp;body=${message}">Email</a></div>`;
+    $('trackInput').value=id;$('copyTicket').onclick=async()=>{try{await navigator.clipboard.writeText(id);toast('Nomor tiket disalin.')}catch{toast('Salin nomor tiket dari teks di atas.')}};
+  }catch(error){out.textContent=error.message}finally{button.disabled=false}
 };
-loginForm.addEventListener('submit',async e=>{
-  e.preventDefault();if(authBusy||panel.hidden||loginForm.hidden||loginFields.disabled)return;
-  const credentials={id:$('adminId').value.trim(),password:$('adminPassword').value};$('adminPassword').value='';
-  authBusy=true;loginFields.disabled=true;setRetry(null);notice('Memeriksa login…');
-  try{
-    const data=await api('admin/login',credentials);if(data?.admin!==true)throw new Error('Sesi admin tidak dapat dibuat.');
-    await checkAdminSession();
-    if(!loginForm.hidden&&!loginFields.disabled)notice('Sesi tidak tersimpan. Gunakan situs Firebase Hosting melalui HTTPS dan izinkan cookie situs.');
-  }catch(err){showLogin(err.message,!err.unavailable);if(err.unavailable)setRetry(checkAdminSession)}
-  finally{authBusy=false}
-});
-async function logoutAdmin(){
-  if(authBusy)return;
-  authBusy=true;++epoch;clearDashboard();setRetry(null);notice('Mengakhiri sesi…');
-  try{const data=await api('admin/logout',{});if(data?.admin!==false)throw new Error('Status sesi tidak dapat dikonfirmasi.');showLogin('Anda sudah keluar.',true)}
-  catch(err){notice('Sesi belum terputus. '+err.message);setRetry(logoutAdmin,'Coba keluar lagi')}
-  finally{authBusy=false}
-}
+$('complaintForm').onreset=()=>{$('submitResult').hidden=true;$('submitResult').replaceChildren()};
+$('trackForm').onsubmit=async event=>{event.preventDefault();const button=$('trackBtn'),out=$('trackResult'),id=$('trackInput').value.trim().toUpperCase();if(button.disabled)return;button.disabled=true;out.hidden=false;out.textContent='Memeriksa status…';
+  try{if(/^OTC-\d{8}-[A-Z0-9]{4}$/.test(id)){let old;try{const tickets=JSON.parse(localStorage.getItem('otolink_care_tickets_v1')||'[]');if(Array.isArray(tickets))old=tickets.find(ticket=>ticket?.id===id)}catch{}out.textContent=old?'Tiket lama · Status lokal: '+old.status+'. Hubungi OtoLink untuk status terbaru.':'Tiket lama tidak ditemukan di browser ini.';return}
+    if(!ticketPattern.test(id))throw problem('Masukkan nomor tiket yang valid.');const data=await api('track',{id});if(data.id!==id||!statuses.includes(data.status))throw problem('Status tiket tidak dapat dikonfirmasi.');out.textContent=id+' · Status: '+data.status;
+  }catch(error){out.textContent=error.message}finally{button.disabled=false}
+};
+$('submitBtn').disabled=$('trackBtn').disabled=false;
+const panel=$('adminPanel'),login=$('adminLoginForm'),dashboard=$('adminDashboard'),loginButton=$('adminLoginBtn'),password=$('adminPassword'),retry=$('adminRetry'),refresh=$('adminRefresh'),more=$('adminMore'),list=$('adminTicketRows'),search=$('adminSearch'),logo=$('logo'),shortcut=$('shortcutInput'),shortcutBox=$('shortcutBox'),trigger='otolink';
+let typed='',previousFocus=null,version=0,busy=false,logoutPending=false,loading=false,rows=[],cursor=null;
+const notice=text=>{$('adminNotice').textContent=text};
+function setRetry(action,label='Periksa sesi lagi'){retry.hidden=!action;retry.textContent=label;retry.onclick=action}
+function toggleShortcut(open){shortcutBox.hidden=!open;logo.setAttribute('aria-expanded',String(open));shortcut.value='';shortcut.setCustomValidity('');typed='';if(open)shortcut.focus()}
+logo.onclick=()=>toggleShortcut(shortcutBox.hidden);$('shortcutClose').onclick=()=>{toggleShortcut(false);logo.focus()};
+function openAdmin(scroll){if(panel.hidden){previousFocus=shortcutBox.contains(document.activeElement)?logo:document.activeElement;toggleShortcut(false);panel.hidden=false;
+    if(logoutPending){login.hidden=true;notice('Logout belum terkonfirmasi.');setRetry(logoutAdmin,'Coba keluar lagi')}
+    else{login.hidden=false;password.value='';notice(scroll?'Masuk dengan akun admin OtoLink.':'Menu Admin terbuka di bagian bawah halaman.');setRetry(()=>resumeSession(),'Gunakan sesi yang masih aktif')}
+  }
+  if(scroll){panel.scrollIntoView({block:'start'});$('adminTitle').focus({preventScroll:true})}}
+shortcut.oninput=event=>{if(!event.isComposing&&shortcut.value.trim().toLowerCase()===trigger)openAdmin(true)};
+shortcut.oncompositionend=()=>{if(shortcut.value.trim().toLowerCase()===trigger)openAdmin(true)};
+shortcutBox.onsubmit=event=>{event.preventDefault();if(shortcut.value.trim().toLowerCase()===trigger)openAdmin(true);else{shortcut.setCustomValidity('Pintasan tidak dikenali.');shortcut.reportValidity()}};
+document.addEventListener('keydown',event=>{if(!panel.hidden||event.defaultPrevented||event.isComposing||event.repeat||event.target.matches?.('input,textarea,select')||event.target.isContentEditable)return;
+  if(event.ctrlKey||event.altKey||event.metaKey||event.key.length!==1){if(event.key!=='Shift')typed='';return}typed=(typed+event.key.toLowerCase()).slice(-trigger.length);if(typed===trigger){typed='';openAdmin(true)}});
+document.addEventListener('input',event=>{const field=event.target;if(!panel.hidden||event.isComposing||event.inputType?.startsWith('delete')||!field.matches?.('#complaintForm textarea,#complaintForm input:not([type=file]),#trackInput'))return;const end=field.selectionEnd??field.value.length;if(field.value.slice(Math.max(0,end-trigger.length),end).toLowerCase()===trigger)openAdmin(false)});
+function clearList(){rows=[];cursor=null;loading=false;search.value='';list.replaceChildren();more.hidden=true;refresh.disabled=more.disabled=false;dashboard.hidden=true}
+function setBusy(value){busy=value;loginButton.disabled=value;$('adminClose').disabled=value}
+function showLogin(text){clearList();login.hidden=false;password.value='';notice(text)}
+function showDashboard(){login.hidden=true;password.value='';setRetry(null);dashboard.hidden=false;loadTickets(true)}
+$('adminClose').onclick=()=>{if(busy)return;++version;clearList();setRetry(null);panel.hidden=true;password.value='';notice('');typed='';(previousFocus?.isConnected&&previousFocus!==document.body?previousFocus:logo).focus()};
+async function verifySession(afterLogin=false){notice('Memeriksa sesi admin…');const data=await api('admin/session');if(data.admin===true){showDashboard();return}if(data.admin!==false)throw problem('Status sesi admin tidak valid.',502);showLogin(afterLogin?'Login diterima, tetapi cookie sesi tidak tersimpan. Gunakan HTTPS dan izinkan cookie situs.':'Tidak ada sesi admin aktif. Masuk dengan ID dan kata sandi.')}
+async function resumeSession(afterLogin=false){if(busy||panel.hidden||logoutPending)return;setBusy(true);setRetry(null);try{await verifySession(afterLogin)}catch(error){notice(error.message);setRetry(()=>resumeSession(afterLogin))}finally{setBusy(false)}}
+login.onsubmit=async event=>{event.preventDefault();if(busy||logoutPending||panel.hidden||login.hidden)return;const credentials={id:$('adminId').value.trim(),password:password.value};password.value='';setBusy(true);setRetry(null);notice('Memeriksa akun admin…');let accepted=false;
+  try{const result=await api('admin/login',credentials);if(result.admin!==true)throw problem('Login admin tidak dapat dikonfirmasi.',502);accepted=true;await verifySession(true)}
+  catch(error){if(!accepted&&error.status===401)notice('Login ditolak. Periksa ID, kata sandi Firebase, dan peran admin.');else if(!accepted&&error.status===403)notice('Permintaan ditolak. Periksa domain yang diizinkan oleh Cloud Function.');else{notice(error.message);if(accepted||!error.status||error.status>=500)setRetry(()=>resumeSession(accepted))}}
+  finally{setBusy(false)}};
+async function logoutAdmin(){if(busy)return;++version;logoutPending=true;setBusy(true);clearList();login.hidden=true;setRetry(null);notice('Mengakhiri sesi…');try{const result=await api('admin/logout',{});if(result.admin!==false)throw problem('Logout belum terkonfirmasi.');logoutPending=false;showLogin('Anda sudah keluar.')}catch(error){notice('Logout belum terkonfirmasi. '+error.message);setRetry(logoutAdmin,'Coba keluar lagi')}finally{setBusy(false)}}
 $('adminLogout').onclick=logoutAdmin;
-function adminError(err){if(err.status===401||err.status===403){++epoch;showLogin('Sesi admin tidak aktif atau akses admin ditolak. Silakan masuk kembali.',true)}else notice(err.message)}
-async function loadTickets(reset){
-  if(loading||dashboard.hidden)return;loading=true;const current=epoch;
-  $('adminRefresh').disabled=true;$('adminMore').disabled=true;notice('Memuat tiket…');
-  try{const data=await api('admin/list',{after:reset?null:cursor});if(current!==epoch)return;if(!Array.isArray(data?.items))throw new Error('Daftar tiket tidak dapat dimuat.');rows=reset?data.items:rows.concat(data.items);cursor=data.next;renderTickets();notice('')}
-  catch(err){if(current===epoch)adminError(err)}
-  finally{if(current===epoch){loading=false;$('adminRefresh').disabled=false;$('adminMore').disabled=false}}
-}
-function renderTickets(){
-  const q=$('adminSearch').value.trim().toLowerCase(),result=rows.filter(t=>[t.id,t.name,t.subject,t.status].some(x=>String(x).toLowerCase().includes(q)));
-  $('adminMore').hidden=!cursor;
-  $('adminTicketRows').innerHTML=result.length?result.map(t=>`<article class="admin-card"><h3>${esc(t.subject)}</h3><p>${esc(t.id)} · ${esc(t.category)} · ${esc(new Date(t.created).toLocaleString('id-ID'))}</p><p>${esc(t.name)}</p><details><summary>Lihat detail laporan</summary><p>WhatsApp: ${esc(t.phone)}<br>Email: ${esc(t.email||'–')}<br>Transaksi: ${esc(t.transaction||'–')}<br>Lampiran: ${esc(t.attachment||'–')}</p><p>${esc(t.message)}</p></details><div class="field"><label for="status-${esc(t.id)}">Status tiket</label><select data-ticket="${esc(t.id)}" id="status-${esc(t.id)}">${statuses.map(s=>`<option${s===t.status?' selected':''}>${esc(s)}</option>`).join('')}</select></div></article>`).join(''):'<p class="message">'+(q?'Tidak ada tiket yang cocok pada daftar ini.':'Belum ada tiket.')+'</p>';
-}
-$('adminSearch').addEventListener('input',renderTickets);
-$('adminRefresh').onclick=()=>loadTickets(true);
-$('adminMore').onclick=()=>loadTickets(false);
-$('adminTicketRows').addEventListener('change',async e=>{
-  const el=e.target,t=rows.find(x=>x.id===el.dataset?.ticket);if(!t||el.disabled)return;const current=epoch;el.disabled=true;
-  try{const data=await api('admin/status',{id:t.id,status:el.value});if(current===epoch){if(data?.id!==t.id||!statuses.includes(data.status))throw new Error('Pembaruan status belum terkonfirmasi.');const item=rows.find(x=>x.id===t.id);if(item)item.status=data.status;renderTickets();toast('Status tiket diperbarui.')}}
-  catch(err){if(current===epoch){el.value=t.status;adminError(err)}}finally{el.disabled=false}
-});
-if('serviceWorker' in navigator&&window.isSecureContext&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw-otolink-care.js').catch(()=>{}));
+function adminError(error){if(error.status===401||error.status===403){++version;showLogin(error.status===401?'Sesi admin tidak aktif. Silakan masuk kembali.':'Akses admin ditolak. Periksa peran akun Firebase.')}else notice(error.message)}
+async function loadTickets(reset){if(loading||dashboard.hidden||(!reset&&!cursor))return;loading=true;const current=version;refresh.disabled=more.disabled=true;notice('Memuat tiket…');try{const data=await api('admin/list',{after:reset?null:cursor});if(current!==version)return;if(!Array.isArray(data.items))throw problem('Daftar tiket tidak valid.');const valid=data.items.filter(item=>typeof item?.id==='string'&&ticketPattern.test(item.id));rows=reset?valid:rows.concat(valid);cursor=typeof data.next==='string'&&ticketPattern.test(data.next)?data.next:null;renderTickets();notice('')}catch(error){if(current===version)adminError(error)}finally{if(current===version){loading=false;refresh.disabled=more.disabled=false}}}
+function renderTickets(){const query=search.value.trim().toLowerCase(),matches=rows.filter(item=>[item.id,item.name,item.subject,item.status].some(value=>String(value??'').toLowerCase().includes(query)));more.hidden=!cursor;list.innerHTML=matches.length?matches.map(item=>`<article class="admin-card"><h3>${esc(item.subject)}</h3><p>${esc(item.id)} · ${esc(item.category)} · ${esc(new Date(item.created).toLocaleString('id-ID'))}</p><p>${esc(item.name)}</p><details><summary>Lihat detail laporan</summary><p>WhatsApp: ${esc(item.phone)}<br>Email: ${esc(item.email||'–')}<br>Transaksi: ${esc(item.transaction||'–')}<br>Lampiran: ${esc(item.attachment||'–')}</p><p>${esc(item.message)}</p></details><div class="field space"><label for="status-${esc(item.id)}">Status tiket</label><select id="status-${esc(item.id)}" data-ticket="${esc(item.id)}">${statuses.map(status=>`<option${status===item.status?' selected':''}>${esc(status)}</option>`).join('')}</select></div></article>`).join(''):`<p class="hint space">${query?'Tidak ada tiket yang cocok.':'Belum ada tiket.'}</p>`}
+search.oninput=renderTickets;refresh.onclick=()=>loadTickets(true);more.onclick=()=>loadTickets(false);
+const updating=new Set();list.onchange=async event=>{const select=event.target,item=rows.find(row=>row.id===select.dataset?.ticket);if(dashboard.hidden||!item)return;const current=version,key=current+':'+item.id;if(updating.has(key)){select.value=item.status;return}updating.add(key);select.disabled=true;try{const result=await api('admin/status',{id:item.id,status:select.value});if(current!==version)return;if(result.id!==item.id||!statuses.includes(result.status))throw problem('Pembaruan status belum terkonfirmasi.');const latest=rows.find(row=>row.id===item.id);if(latest)latest.status=result.status;renderTickets();toast('Status tiket diperbarui.')}catch(error){if(current===version){select.value=item.status;adminError(error)}}finally{updating.delete(key);select.disabled=false}};
+if('serviceWorker'in navigator&&location.protocol==='https:')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw-otolink-care.js').catch(()=>{}));
 </script>
 </body>
 </html>
