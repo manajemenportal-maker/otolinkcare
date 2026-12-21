@@ -107,7 +107,7 @@ const normalize=value=>String(value).toLocaleLowerCase('id-ID').replace(/\s+/g,'
 const faqText=new Map(faqItems.map(item=>[item,normalize(item.querySelector('summary span:last-child').textContent+' '+item.querySelector('.answer').textContent)]));let faqCategory='all';
 function renderFaq(){const words=normalize(faqSearch.value).split(' ').filter(Boolean);let shown=0;for(const item of faqItems){const visible=(faqCategory==='all'||item.dataset.faq===faqCategory)&&words.every(word=>faqText.get(item).includes(word));item.hidden=!visible;if(visible)shown++;else item.open=false;}for(const button of filters)button.setAttribute('aria-pressed',String(button.dataset.filter===faqCategory));$('faqCount').textContent='Menampilkan '+shown+' dari '+faqItems.length+' pertanyaan';$('faqEmpty').hidden=shown!==0;}
 faqSearch.oninput=renderFaq;filters.forEach(button=>button.onclick=()=>{faqCategory=button.dataset.filter;renderFaq();});$('faqReset').onclick=()=>{faqCategory='all';faqSearch.value='';renderFaq();faqSearch.focus();};$('faqControls').hidden=false;renderFaq();
-if('serviceWorker' in navigator&&location.protocol==='https:')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw-otolink-care.js').catch(()=>{}));
+// Jangan daftarkan ulang service worker. File pengganti di URL lama menghentikan pendaftaran yang sudah ada.
 </script>
 </body>
 </html>
